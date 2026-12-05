@@ -46,11 +46,7 @@ With an **11-year legacy** at **YITH** (including its acquisition by **Newfold D
 
 ### 📈 GitHub Stats
 
-![My GitHub activity](assets/gitography.svg)
+<p align="center">
+  <img src="assets/gitography.svg" alt="My GitHub activity" width="580">
+</p>
 
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github.com/geckod22/geckod22/blob/snake/github-contribution-grid-snake-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://github.com/geckod22/geckod22/blob/snake/github-contribution-grid-snake.svg" />
-<img alt="github-snake" src="https://github.com/geckod22/geckod22/blob/snake/github-contribution-grid-snake.svg" />
-</picture>
