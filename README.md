@@ -46,9 +46,7 @@ With an **11-year legacy** at **YITH** (including its acquisition by **Newfold D
 
 ### 📈 GitHub Stats
 
-| Base Stats | Top Languages |
-| :---: | :---: |
-| <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=geckod22&show_icons=true&theme=tokyonight&hide_border=true" height="150px" /> | <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=geckod22&layout=compact&theme=tokyonight&hide_border=true" height="150px" /> |
+![My GitHub activity](assets/gitography.svg)
 
 
 <picture>
