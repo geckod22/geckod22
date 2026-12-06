@@ -1,0 +1,190 @@
+{
+  "retrievedOn": "2026-12-06",
+  "note": "Original SVG exports; no artwork or colors edited. SHA256 records the exact downloaded snapshot.",
+  "assets": [
+    {
+      "File": "php.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "F22619A19C99A123E4678D71826F65F223721A739631DFF46DE39827C9EE0633"
+    },
+    {
+      "File": "wordpress.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "42F73BD829BF978A8C4E4EE45D834E8D316E3ECAA2554846F33DF67088A5B810"
+    },
+    {
+      "File": "javascript.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "0656FF65FC8EEACDA5C78D7F9FFE91EC1EB919DB64F56E0B7DCD460AF4BBD36C"
+    },
+    {
+      "File": "typescript.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "C9191199F4049920C2FC19035B8A6664F37F4689FCD9E8434E786097E78863F0"
+    },
+    {
+      "File": "html5.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "34826E5B3315DAADF4FA15F723A3C1D5BA4A89277BFD94E22AC4D7D3D54338C5"
+    },
+    {
+      "File": "css3.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "36B7D94B657D571D3F94042ACBF6A4C86A5301A222F83F4B4583AD2ACF6E297D"
+    },
+    {
+      "File": "react.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "5825B649C8C04DEC13ECF01D0182401BD0EC71789D2FA06224866D882CD1515F"
+    },
+    {
+      "File": "vite.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/vite/vite-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "4F1EFE20DCAE967DFE94EE5CAB513CAF5BE12B9B1FE5AC9D0E73E352ADDCD678"
+    },
+    {
+      "File": "nodejs.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "3218687C5EA24A4D4C0A33DC5C287DA38C33A72DCFE9382469D7CE4E0BF661FB"
+    },
+    {
+      "File": "python.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "71493B4A732F0532B3A03A7A95DA3EE11A65766367C8303B901FFBE7BF91A3A2"
+    },
+    {
+      "File": "kotlin.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "5053C2E1288582D1AC2CFC1E807EABB7F6059B1AA2F7D04E5CF00063682A2CBE"
+    },
+    {
+      "File": "cloudflare.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "6BB87EDF9D3759AB11EFB064A4CBE25271D4761539AA4928E68BCAF795839C63"
+    },
+    {
+      "File": "docker.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "3FD830EA69431ED7A0B8D068CD5B34AD3F00A1A78195D50F13FF56713F2462E1"
+    },
+    {
+      "File": "github.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "45262793DE6292206A895ED63593CDB1EAED82074173F7F4B5BDB3E427CA805A"
+    },
+    {
+      "File": "githubactions.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "3A2524052CCF301D1A239F20CFEF98D655E060C51CC29C5E94C867913899A47E"
+    },
+    {
+      "File": "git.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "717A57EA97BF7E86DE721DAB3E68AFAC66332A10676D5C9ABCE4AE6A5A9C9983"
+    },
+    {
+      "File": "vscode.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "503D580C442A7071AAE180D9B4766E312E4600BF0E9D842B30F56D0E614ECEB8"
+    },
+    {
+      "File": "postman.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "0B366C7A023328B0D95E8C90D9050519B8C31D206F8B34DB17742488F72EFCCB"
+    },
+    {
+      "File": "codex.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/codex/codex-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "E1813C1FBEE3CD28322F826C0149E0C652215469A9E03E88B79B8090839E2EA1"
+    },
+    {
+      "File": "n8n.svg",
+      "Url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/n8n/n8n-original.svg",
+      "Collection": "Devicon",
+      "License": "MIT",
+      "Attribution": "Copyright (c) 2015 konpa and Devicon contributors",
+      "SHA256": "21E959A63ECE5523ACD21E3C462426607392934F25F843085C3BE0C0CA122FED"
+    },
+    {
+      "File": "elevenlabs.svg",
+      "Url": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/elevenlabs.svg",
+      "Collection": "Simple Icons",
+      "License": "CC0-1.0",
+      "Attribution": "Simple Icons contributors",
+      "SHA256": "E7BF01C62C849C3BD59EB117B7479CC8CC47DAF941A3CDAAAFC4791610FB2A40"
+    },
+    {
+      "File": "modelcontextprotocol.svg",
+      "Url": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/modelcontextprotocol.svg",
+      "Collection": "Simple Icons",
+      "License": "CC0-1.0",
+      "Attribution": "Simple Icons contributors",
+      "SHA256": "4796BC576053CF2AE4724EA1813D9F4EC05BC671154ABDD80A18B790613C7D81"
+    },
+    {
+      "File": "reaper.svg",
+      "Url": "https://api.iconify.design/fad/logo-reaper.svg",
+      "Collection": "Font Audio via Iconify",
+      "License": "CC-BY-4.0 (Iconify collection metadata)",
+      "Attribution": "Michelangelo Nottoli (@fefanto), Font Audio; https://github.com/fefanto/fontaudio",
+      "SHA256": "C52B88D6EFADE278B2F17ED9B04F3B7FCAD8835BAAABE7E8CFC4E8C64C65FFA2"
+    }
+  ]
+}
