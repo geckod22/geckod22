@@ -47,6 +47,6 @@ With an **11-year legacy** at **YITH** (including its acquisition by **Newfold D
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="assets/gitography.svg" alt="My GitHub activity" width="580">
+  <img src="assets/gitography.svg" alt="My GitHub activity" width="100%">
 </p>
 

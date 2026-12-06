@@ -26,6 +26,8 @@ jobs:
           username: geckod22
           token: ${{ secrets.GITOGRAPHY_PUBLIC_CLASSIC_TOKEN }}
           show: stars,commits,prs,issues,languages,activity
+          activity_style: constellation
+          activity_motion: animated
           output: assets/gitography.svg
       - name: Commit and push card
         if: steps.card.outputs.changed == 'true'
