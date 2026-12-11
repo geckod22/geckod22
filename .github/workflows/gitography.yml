@@ -21,11 +21,11 @@ jobs:
       - uses: actions/checkout@v7
       - name: Generate card
         id: card
-        uses: geckod22/Gitography@feat/language-layouts # Pin a full commit SHA for a fixed version.
+        uses: geckod22/Gitography@feat/merged-prs # Pin a full commit SHA for a fixed version.
         with:
           username: geckod22
           token: ${{ secrets.GITOGRAPHY_PUBLIC_CLASSIC_TOKEN }}
-          show: stars,commits,prs,issues,languages,activity,streaks
+          show: stars,commits,prs,merged_prs,issues,languages,activity,streaks
           activity_style: constellation
           activity_motion: animated
           streak_period: all-time
